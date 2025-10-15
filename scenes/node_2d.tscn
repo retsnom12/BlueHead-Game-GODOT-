@@ -1,0 +1,117 @@
+[gd_scene load_steps=14 format=3 uid="uid://djqfsahk6860r"]
+
+[ext_resource type="Script" path="res://scripts/gamemanager.gd" id="1_8oa3g"]
+[ext_resource type="Texture2D" uid="uid://3ve26tlle8jw" path="res://assets/9cc1b7ba-27bc-420e-a355-3aef4c6aa737_scaled.jpg" id="1_10fvf"]
+[ext_resource type="FontFile" uid="uid://c3u0vh5s87koe" path="res://assets/Bagura Font Pack v1.1/Bagura Light.ttf" id="2_qbaqk"]
+[ext_resource type="PackedScene" uid="uid://c2d8j6r0ivnde" path="res://scenes/character_body_2d.tscn" id="2_y12t1"]
+[ext_resource type="PackedScene" uid="uid://86qjsi18ujqc" path="res://scenes/area_2d.tscn" id="3_l8m5n"]
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_302us"]
+b = Vector2(99, 0)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_wo63b"]
+a = Vector2(-60, 169)
+b = Vector2(158, 168)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_5dkdr"]
+a = Vector2(272, 87)
+b = Vector2(-296, 86)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_p0uor"]
+a = Vector2(219, 8)
+b = Vector2(-2, 8)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_dyjfc"]
+a = Vector2(106, 11)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_u3kcl"]
+a = Vector2(-105, 180)
+b = Vector2(227, 72)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_1f3gs"]
+a = Vector2(-116, 111)
+b = Vector2(61, 110)
+
+[sub_resource type="SegmentShape2D" id="SegmentShape2D_0v4vt"]
+a = Vector2(-74, -34)
+b = Vector2(-73, 186)
+
+[node name="game" type="Node2D"]
+
+[node name="gamemanager" type="Node" parent="."]
+unique_name_in_owner = true
+script = ExtResource("1_8oa3g")
+
+[node name="scrlbl" type="Label" parent="gamemanager"]
+offset_left = 1064.0
+offset_top = 43.0
+offset_right = 1150.0
+offset_bottom = 131.0
+theme_override_colors/font_color = Color(0.735822, 3.03224e-06, 0.445985, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_qbaqk")
+
+[node name="9Cc1b7Ba-27Bc-420e-a355-3Aef4c6Aa737Scaled" type="Sprite2D" parent="."]
+position = Vector2(590, 336)
+texture = ExtResource("1_10fvf")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(579, 324)
+
+[node name="CharacterBody2D" parent="." instance=ExtResource("2_y12t1")]
+position = Vector2(164, 285)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(0, 269)
+shape = SubResource("SegmentShape2D_302us")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(166, 214)
+shape = SubResource("SegmentShape2D_wo63b")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(400, 409)
+shape = SubResource("SegmentShape2D_5dkdr")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(565, 115)
+shape = SubResource("SegmentShape2D_p0uor")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(335, 226)
+shape = SubResource("SegmentShape2D_dyjfc")
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(777, 311)
+shape = SubResource("SegmentShape2D_u3kcl")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(1123, 271)
+shape = SubResource("SegmentShape2D_1f3gs")
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(177, 310)
+shape = SubResource("SegmentShape2D_0v4vt")
+
+[node name="coins" type="Node" parent="."]
+
+[node name="Area2D" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(23, 216)
+
+[node name="Area2D2" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(266, 334)
+
+[node name="Area2D3" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(361, 186)
+
+[node name="Area2D4" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(593, 74)
+
+[node name="Area2D5" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(1014, 333)
+
+[node name="Area2D6" parent="coins" instance=ExtResource("3_l8m5n")]
+position = Vector2(592, 445)

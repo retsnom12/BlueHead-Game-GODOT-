@@ -1,0 +1,22 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1727389875
+export_presets.cfg::TextFile::-1::1727389423::0::1::::<><>::
+icon.svg::CompressedTexture2D::3575772752297859193::1727284596::1727284603::1::::<><>::
+::res://assets/::1727389944
+9cc1b7ba-27bc-420e-a355-3aef4c6aa737_scaled.jpg::CompressedTexture2D::2008932297196483516::1727285951::1727285953::1::::<><>::
+bluehead-removebg-preview.png::CompressedTexture2D::-1::1727389250::1727389272::1::::<><>::
+bluehead-removebg-preview.svg::CompressedTexture2D::8870407939898079797::1727389944::1727389945::1::::<><>::
+coin_gold.png::CompressedTexture2D::63032368144384788::1727330509::1727330512::1::::<><>::
+Screenshot_2024-09-25_104424-removebg-preview.png::CompressedTexture2D::3205490407505833861::1727286316::1727286317::1::::<><>::
+::res://assets/Bagura Font Pack v1.1/::1727386845
+Bagura Bold.ttf::FontFile::6569605814668048831::1727386824::1727386845::1::::<><>::
+Bagura Light.ttf::FontFile::6780972385694258776::1727386824::1727386845::1::::<><>::
+Bagura_Umbreia.ttf::FontFile::6680354813547505593::1727386824::1727386845::1::::<><>::
+::res://scenes/::1727389394
+area_2d.tscn::PackedScene::2381216053465284278::1727387824::0::1::::<><>::uid://5ses1tvp3dw::::res://assets/coin_gold.png<>res://scripts/area_2d.gd
+character_body_2d.tscn::PackedScene::6676154667414639526::1727387824::0::1::::<><>::uid://blw07uidomp6l::::res://assets/Screenshot_2024-09-25_104424-removebg-preview.png<>res://scripts/character_body_2d.gd
+node_2d.tscn::PackedScene::7824327428451416791::1727389394::0::1::::<><>::res://scripts/gamemanager.gd<>uid://3ve26tlle8jw::::res://assets/9cc1b7ba-27bc-420e-a355-3aef4c6aa737_scaled.jpg<>uid://c3u0vh5s87koe::::res://assets/Bagura Font Pack v1.1/Bagura Light.ttf<>uid://c2d8j6r0ivnde::::res://scenes/character_body_2d.tscn<>uid://86qjsi18ujqc::::res://scenes/area_2d.tscn
+::res://scripts/::1727386527
+area_2d.gd::GDScript::-1::1727331933::0::1::::<>Area2D<>::
+character_body_2d.gd::GDScript::-1::1727330390::0::1::::<>CharacterBody2D<>::
+gamemanager.gd::GDScript::-1::1727386527::0::1::::<>Node<>::

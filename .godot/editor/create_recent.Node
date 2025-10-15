@@ -1,0 +1,10 @@
+Label
+Node
+CollisionShape2D
+AnimatedSprite2D
+Area2D
+CharacterBody2D
+TileMap
+Sprite2D
+StaticBody2D
+Camera2D

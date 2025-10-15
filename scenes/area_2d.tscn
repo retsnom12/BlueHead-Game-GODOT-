@@ -1,0 +1,88 @@
+[gd_scene load_steps=13 format=3 uid="uid://86qjsi18ujqc"]
+
+[ext_resource type="Texture2D" uid="uid://5ses1tvp3dw" path="res://assets/coin_gold.png" id="1_rdnt0"]
+[ext_resource type="Script" path="res://scripts/area_2d.gd" id="1_wttko"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oaawo"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvequ"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cyofy"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoi3h"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c3c6p"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m7g4t"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0ers1"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nfbd1"]
+atlas = ExtResource("1_rdnt0")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_6y4rm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oaawo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvequ")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cyofy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoi3h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_c3c6p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m7g4t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0ers1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nfbd1")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bj3tq"]
+
+[node name="Area2D" type="Area2D"]
+collision_mask = 2
+script = ExtResource("1_wttko")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(27, 28)
+scale = Vector2(1.78125, 1.59375)
+sprite_frames = SubResource("SpriteFrames_6y4rm")
+autoplay = "default"
+frame = 2
+frame_progress = 0.250315
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(27, 18)
+shape = SubResource("CircleShape2D_bj3tq")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
